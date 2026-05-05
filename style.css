@@ -1,0 +1,23 @@
+font-family: 'Merriweather', serif;
+section{
+    display: flex;
+}
+h1{
+    font-size: 55px;
+}
+.half-width{
+    width: 30%;
+ }
+.color{
+    color: hotpink;
+}
+.button{
+    color: wheat;
+    background-color: blue;
+    border-radius: 5px;
+    padding: 5px 7px;
+    text-decoration: none;
+}
+p{
+    font-size: large;
+}
